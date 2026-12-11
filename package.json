@@ -1,0 +1,13 @@
+{
+  "name": "sann-nodes-03-relay",
+  "version": "1.0.0",
+  "description": "SANN Nodes 03 P2P Signaling & Agentic Relay Server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "ws": "^8.17.0"
+  }
+}
