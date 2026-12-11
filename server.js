@@ -53,7 +53,7 @@ app.get('/subscribe', (req, res) => {
     .price { font-size: 28px; color: #3fb950; font-weight: bold; }
     #key-box { display: none; margin-top: 16px; padding: 12px; background: #0d1117; border: 1px solid #3fb950; border-radius: 6px; word-break: break-all; }
   </style>
-  <script src="https://paypal.com{PAYPAL_CLIENT_ID}&currency=USD"></script>
+  <script src="https://https://paypal.com/sdk/js?client-id=${PAYPAL_CLIENT_ID}https://paypal.com{PAYPAL_CLIENT_ID}&currency=USDcurrency=USD"></script>
 </head>
 <body>
   <div class="card">
@@ -105,7 +105,7 @@ app.post('/api/billing/paypal-verify', async (req, res) => {
   if (!orderId) return res.status(400).json({ error: 'orderId required' });
 
   try {
-    const base = PAYPAL_ENV === 'live' ? 'https://paypal.com' : 'https://paypal.com';
+    const base = PAYPAL_ENV === 'live' ? 'https://https://paypal.com' : 'https://https://paypal.com';
     const auth = Buffer.from(`${PAYPAL_CLIENT_ID}:${PAYPAL_SECRET}`).toString('base64');
 
     const tokenRes = await fetch(`${base}/v1/oauth2/token`, {
