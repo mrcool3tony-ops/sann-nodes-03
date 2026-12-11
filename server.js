@@ -53,7 +53,7 @@ app.get('/subscribe', (req, res) => {
     .price { font-size: 28px; color: #3fb950; font-weight: bold; }
     #key-box { display: none; margin-top: 16px; padding: 12px; background: #0d1117; border: 1px solid #3fb950; border-radius: 6px; word-break: break-all; }
   </style>
-  <script src="https://https://paypal.com?client-id=&currency=USD"></script>
+  <script src="https://www.paypal.com/sdk/js?client-id=&currency=USD"></script>
 </head>
 <body>
   <div class="card">
