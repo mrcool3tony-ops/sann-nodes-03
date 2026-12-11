@@ -18,7 +18,7 @@ const apiKeys = new Map([
   ['sann_demo_free_001', { owner: 'Antipolo Master Node', tier: 'PRO_NODE', active: true }]
 ]);
 
-const PAYPAL_CLIENT_ID = process.env.PAYPAL_CLIENT_ID || 'YOUR_PAYPAL_CLIENT_ID';
+const PAYPAL_CLIENT_ID = (process.env.PAYPAL_CLIENT_ID || "").trim() || 'YOUR_PAYPAL_CLIENT_ID';
 const PAYPAL_SECRET = process.env.PAYPAL_SECRET || 'YOUR_PAYPAL_SECRET';
 const PAYPAL_ENV = process.env.PAYPAL_ENV || 'sandbox'; // palitan ng 'live' sa Render env vars
 const ADMIN_SECRET = process.env.ADMIN_SECRET || 'sann-antipolo-master-2026';
